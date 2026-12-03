@@ -14,11 +14,15 @@ mixes=json.loads(p.read_text())
 seen={m["id"] for m in mixes}
 cutoff=(datetime.datetime.now(datetime.timezone.utc)-datetime.timedelta(days=7)).isoformat()
 queries=["Cercle DJ set","Boiler Room DJ set","Mixmag Lab DJ set","Tomorrowland DJ set","DJ Mag live set","house DJ set","techno DJ set","trance DJ set","drum and bass DJ set","megamix DJ"]
+hip_queries=["hip hop DJ set old school","90s 2000s hip hop megamix boom bap","R&B DJ mix","CZ SK rap DJ mix","DJ Jazzy Jeff DJ Premier DMC turntablism scratch DJ set","Boiler Room hip hop DJ set"]
+# Alternate search groups across the four daily runs to limit shared API usage.
+slot=datetime.datetime.now(datetime.timezone.utc).hour//6
+queries=queries[slot%2::2]+hip_queries[slot%2::2]
 ids={}
 for q in queries:
     for v in api("search",part="snippet",type="video",videoDuration="long",publishedAfter=cutoff,maxResults=25,q=q):
         i=v["id"]["videoId"]
-        if i not in seen: ids[i]=q
+        if i not in seen: ids.setdefault(i,q)
 added=[]
 for start in range(0,len(ids),50):
     for v in api("videos",part="snippet,contentDetails,status",id=",".join(list(ids)[start:start+50])):
@@ -29,8 +33,11 @@ for start in range(0,len(ids),50):
         d=re.fullmatch(r"PT(?:(\d+)H)?(?:(\d+)M)?(?:(\d+)S)?",v["contentDetails"]["duration"])
         if not d or sum(int(x or 0)*f for x,f in zip(d.groups(),[3600,60,1]))<1200: continue
         if s["publishedAt"][:10]<cutoff[:10]: continue
-        genre=next((g for term,g in [("trance","Trance"),("drum and bass","Drum and Bass"),("techno","Techno"),("house","House")] if term in t),"Other")
+        genre=next((g for pattern,g in [(r"\b(?:hip[ -]?hop|rap|boom bap|turntablism|scratch|dmc)\b","Hip Hop"),(r"\b(?:r\s*&\s*b|rnb|rhythm and blues)\b","R&B"),(r"\btrance\b","Trance"),(r"\b(?:drum\s*(?:and|&|n)\s*bass|dnb)\b","Drum & Bass"),(r"\btechno\b","Techno"),(r"\bhouse\b","House")] if re.search(pattern,t+" "+channel.lower())),"Other")
+        if genre=="Other" and ids[v["id"]] in hip_queries and re.search(r"\b(?:jazzy jeff|dj premier)\b",t+" "+channel.lower()): genre="Hip Hop"
         added.append(dict(id=v["id"],title=title,dj=channel,genre=genre,url="https://www.youtube.com/watch?v="+v["id"],publishedAt=s["publishedAt"][:10],categories=["megamix"] if "megamix" in t else [],source=channel,selection="Automatic scanner"))
 added.sort(key=lambda m:m["publishedAt"],reverse=True)
-if added: p.write_text(json.dumps(mixes+added[:50],ensure_ascii=False,indent=2)+"\n")
+hip=[m for m in added if m["genre"] in ("Hip Hop","R&B")][:15]
+chosen=hip+[m for m in added if m not in hip][:50-len(hip)]
+if chosen: p.write_text(json.dumps(mixes+chosen,ensure_ascii=False,indent=2)+"\n")
 print("Candidates:",len(ids),"Added:",min(len(added),50))
