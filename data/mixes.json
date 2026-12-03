@@ -24,5 +24,18 @@
     ],
     "source": "DJ Mag",
     "selection": "Manual editorial selection"
+  },
+  {
+    "id": "c0-hvjV2A5Y",
+    "title": "Fred again.. | Boiler Room: London",
+    "dj": "Fred again..",
+    "genre": "House",
+    "url": "https://www.youtube.com/watch?v=c0-hvjV2A5Y",
+    "publishedAt": "2022",
+    "categories": [
+      "legend"
+    ],
+    "source": "Boiler Room",
+    "selection": "Manual editorial selection"
   }
 ]
