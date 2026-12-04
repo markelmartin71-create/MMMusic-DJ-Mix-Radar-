@@ -31,7 +31,7 @@ added=[]
 for start in range(0,len(ids),50):
     for v in api("videos",part="snippet,contentDetails,status",id=",".join(list(ids)[start:start+50])):
         s=v["snippet"]; title=s["title"]; channel=s["channelTitle"]; t=title.lower()
-        if v["status"].get("containsSyntheticMedia") or re.search(r"melayu rock reborn|visa sound creations",channel,re.I): continue
+        if v["status"].get("containsSyntheticMedia") or re.search(r"melayu rock reborn|visa sound creations|afronesia",channel,re.I): continue
         if s.get("liveBroadcastContent")!="none" or not v["status"].get("embeddable") or s.get("categoryId")!="10": continue
         if re.search(r"\b(ai generated|ai music|suno|udio|reaction|tutorial|teaser|shorts|playlist)\b",t+" "+s.get("description","").lower()[:500]): continue
         if not re.search(r"\b(dj set|live set|full set|megamix|mix|boiler room|cercle|tomorrowland|mixmag|b2b)\b",t): continue
