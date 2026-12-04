@@ -1,7 +1,7 @@
 name: DJ Mix Scanner
 on:
   schedule:
-    - cron: '17 */6 * * *'
+    - cron: '40 */6 * * *'
   workflow_dispatch:
 permissions:
   contents: write
