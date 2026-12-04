@@ -1,14 +1,18 @@
-import os,json,re,datetime,urllib.request,urllib.parse
+import os,json,re,datetime,urllib.request,urllib.parse,urllib.error,time
 from pathlib import Path
 key=os.environ.get("YOUTUBE_API_KEY")
 if not key: raise SystemExit("Missing YOUTUBE_API_KEY repository secret")
 def api(endpoint,**params):
     params["key"]=key
-    try:
-        with urllib.request.urlopen("https://www.googleapis.com/youtube/v3/"+endpoint+"?"+urllib.parse.urlencode(params),timeout=30) as r:
-            return json.load(r)["items"]
-    except urllib.error.HTTPError as e:
-        raise SystemExit("YouTube API HTTP "+str(e.code)) from None
+    for attempt in range(3):
+        try:
+            time.sleep(0.3)
+            with urllib.request.urlopen("https://www.googleapis.com/youtube/v3/"+endpoint+"?"+urllib.parse.urlencode(params),timeout=30) as r:
+                return json.load(r)["items"]
+        except urllib.error.HTTPError as e:
+            if e.code not in (429,500,502,503,504) or attempt == 2:
+                raise SystemExit("YouTube API HTTP "+str(e.code)) from None
+            time.sleep(15 * (2 ** attempt))
 p=Path("data/mixes.json")
 mixes=json.loads(p.read_text())
 seen={m["id"] for m in mixes}
@@ -17,7 +21,7 @@ queries=["Cercle DJ set","Boiler Room DJ set","Mixmag Lab DJ set","Tomorrowland 
 hip_queries=["hip hop DJ set old school","90s 2000s hip hop megamix boom bap","R&B DJ mix","CZ SK rap DJ mix","DJ Jazzy Jeff DJ Premier DMC turntablism scratch DJ set","Boiler Room hip hop DJ set"]
 # Alternate search groups across the four daily runs to limit shared API usage.
 slot=datetime.datetime.now(datetime.timezone.utc).hour//6
-queries=queries[slot%2::2]+hip_queries[slot%2::2]
+queries=(queries+hip_queries)[slot%4::4]
 ids={}
 for q in queries:
     for v in api("search",part="snippet",type="video",videoDuration="long",publishedAfter=cutoff,maxResults=25,q=q):
@@ -27,6 +31,7 @@ added=[]
 for start in range(0,len(ids),50):
     for v in api("videos",part="snippet,contentDetails,status",id=",".join(list(ids)[start:start+50])):
         s=v["snippet"]; title=s["title"]; channel=s["channelTitle"]; t=title.lower()
+        if v["status"].get("containsSyntheticMedia") or re.search(r"melayu rock reborn|visa sound creations",channel,re.I): continue
         if s.get("liveBroadcastContent")!="none" or not v["status"].get("embeddable") or s.get("categoryId")!="10": continue
         if re.search(r"\b(ai generated|ai music|suno|udio|reaction|tutorial|teaser|shorts|playlist)\b",t+" "+s.get("description","").lower()[:500]): continue
         if not re.search(r"\b(dj set|live set|full set|megamix|mix|boiler room|cercle|tomorrowland|mixmag|b2b)\b",t): continue
