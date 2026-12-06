@@ -21,7 +21,8 @@ queries=["Cercle DJ set","Boiler Room DJ set","Mixmag Lab DJ set","Tomorrowland 
 hip_queries=["hip hop DJ set old school","90s 2000s hip hop megamix boom bap","R&B DJ mix","CZ SK rap DJ mix","DJ Jazzy Jeff DJ Premier DMC turntablism scratch DJ set","Boiler Room hip hop DJ set"]
 # Alternate search groups across the four daily runs to limit shared API usage.
 slot=datetime.datetime.now(datetime.timezone.utc).hour//6
-queries=(queries+hip_queries)[slot%4::4]
+star_queries=["Anyma Tale Of Us ARTBAT DJ set","Boris Brejcha Ann Clue DJ set","Carl Cox UMEK Adam Beyer DJ set","Black Coffee Keinemusik DJ set","Solomun Marco Carola DJ set","Charlotte de Witte Amelie Lens DJ set","Sasha John Digweed Hernan Cattaneo DJ set","Richie Hawtin Sven Vath Tiesto DJ set"]
+queries=(queries+hip_queries)[slot%4::4]+star_queries[slot%4::4]
 ids={}
 for q in queries:
     for v in api("search",part="snippet",type="video",videoDuration="long",publishedAfter=cutoff,maxResults=25,q=q):
