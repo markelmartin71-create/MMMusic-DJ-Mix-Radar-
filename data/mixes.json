@@ -869,17 +869,6 @@
     "selection": "Automatic scanner"
   },
   {
-    "id": "aKUFD_bmmIo",
-    "title": "afro house mix",
-    "dj": "noZati",
-    "genre": "House",
-    "url": "https://www.youtube.com/watch?v=aKUFD_bmmIo",
-    "publishedAt": "2026-11-28",
-    "categories": [],
-    "source": "noZati",
-    "selection": "Automatic scanner"
-  },
-  {
     "id": "tF5HdPgtrsA",
     "title": "SETLIST 052 - WHYKNOTME | Lost Stories Academy | Tech House & Techno (DJ Set)",
     "dj": "Lost Stories Academy",
@@ -4623,6 +4612,28 @@
     "publishedAt": "2026-12-07",
     "categories": [],
     "source": "Danny B Hollywood MUSIC",
+    "selection": "Automatic scanner"
+  },
+  {
+    "id": "2-aLncpI-U0",
+    "title": "Old School Hip Hop Vibes 🔥 Best 90s & 2000s Style Rap Mix with a Modern Twist",
+    "dj": "Street Groove Vault",
+    "genre": "Hip Hop",
+    "url": "https://www.youtube.com/watch?v=2-aLncpI-U0",
+    "publishedAt": "2026-12-02",
+    "categories": [],
+    "source": "Street Groove Vault",
+    "selection": "Automatic scanner"
+  },
+  {
+    "id": "pOB6ApYcF0A",
+    "title": "Techno DJ Set | Estrella - Agujero Negro Puerto Vallarta (Nov 6, 2026)",
+    "dj": "AGUJERO NEGRO MX",
+    "genre": "Techno",
+    "url": "https://www.youtube.com/watch?v=pOB6ApYcF0A",
+    "publishedAt": "2026-12-06",
+    "categories": [],
+    "source": "AGUJERO NEGRO MX",
     "selection": "Automatic scanner"
   }
 ]
