@@ -29,6 +29,8 @@ for x in rows:
         continue
     if vid in blocked or channel in blocked or any(x.get(k) in blocked for k in ('channelId','source') if isinstance(x.get(k),str)) or x.get('containsSyntheticMedia') is True or v.get('status',{}).get('containsSyntheticMedia') is True or pattern.search(' '.join(map(str,fields))):
         if vid: blocked.add(vid)
+    elif not v or v.get('status',{}).get('privacyStatus') != 'public':
+        continue
     else:
         keep.append(x)
 if isinstance(raw,dict):
