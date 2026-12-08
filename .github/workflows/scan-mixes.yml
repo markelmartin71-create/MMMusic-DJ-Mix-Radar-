@@ -1,5 +1,10 @@
 name: DJ Mix Scanner
 on:
+  push:
+    paths:
+      - 'ai_audit.py'
+      - 'scripts/scan_mixes.py'
+      - '.github/workflows/scan-mixes.yml'
   schedule:
     - cron: '40 */6 * * *'
   workflow_dispatch:
