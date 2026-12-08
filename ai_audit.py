@@ -1,4 +1,4 @@
-import json, os, re, urllib.request, urllib.parse
+import json, os, re, urllib.request, urllib.parse, urllib.error
 from pathlib import Path
 p=Path("data/mixes.json")
 raw=json.loads(p.read_text())
@@ -14,8 +14,12 @@ meta={}
 ids=list(dict.fromkeys(x['id'] for x in rows if re.fullmatch(r'[A-Za-z0-9_-]{11}',str(x.get('id','')))))
 for i in range(0,len(ids),50):
     url='https://www.googleapis.com/youtube/v3/videos?'+urllib.parse.urlencode({'part':'snippet,status','id':','.join(ids[i:i+50])})
-    with urllib.request.urlopen(urllib.request.Request(url,headers={'X-Goog-Api-Key':key}),timeout=30) as response:
-        meta.update({v['id']:v for v in json.load(response)['items']})
+    try:
+        with urllib.request.urlopen(urllib.request.Request(url,headers={'X-Goog-Api-Key':key}),timeout=30) as response:
+            meta.update({v['id']:v for v in json.load(response)['items']})
+    except (urllib.error.URLError, TimeoutError) as exc:
+        print('Metadata temporarily unavailable:', type(exc).__name__)
+        break
 blocked_names = {'afrosouls01', 'alexosbp', 'noiraofficialmk', 'afrosouls', 'noiraofficial'}
 def normalized_name(value):
     return re.sub(r'[^a-z0-9]', '', str(value).lower())
@@ -32,7 +36,9 @@ for x in rows:
         continue
     if any(normalized_name(value) in blocked_names for value in (s.get('channelTitle'), x.get('channel'), x.get('channelTitle'), x.get('source'), x.get('channelHandle'), x.get('artist'), x.get('uploader'))) or vid in blocked or channel in blocked or any(x.get(k) in blocked for k in ('channelId','source') if isinstance(x.get(k),str)) or x.get('containsSyntheticMedia') is True or v.get('status',{}).get('containsSyntheticMedia') is True or pattern.search(' '.join(map(str,fields))):
         if vid: blocked.add(vid)
-    elif not v or v.get('status',{}).get('privacyStatus') != 'public':
+    elif not v:
+        keep.append(x)
+    elif v.get('status',{}).get('privacyStatus') != 'public':
         continue
     else:
         keep.append(x)
