@@ -1524,17 +1524,6 @@
     "selection": "Automatic scanner"
   },
   {
-    "id": "3gnfT8X1siU",
-    "title": "Martin Garrix @ Live at Tomorrowland 2027 / Melodic Techno & Progressive House / DJ Set",
-    "dj": "EDM-Faker",
-    "genre": "Techno",
-    "url": "https://www.youtube.com/watch?v=3gnfT8X1siU",
-    "publishedAt": "2026-11-28",
-    "categories": [],
-    "source": "EDM-Faker",
-    "selection": "Automatic scanner"
-  },
-  {
     "id": "GlEYTCdc3OQ",
     "title": "Tomorrowland 2027 🔥 David Guetta, Martin Garrix, Avicii, Dimitri Vegas / Mainstage Hits 2027",
     "dj": "Anyma - Tomorrowland",
@@ -3456,17 +3445,6 @@
     "selection": "Automatic scanner"
   },
   {
-    "id": "5Ka9X_YmRqA",
-    "title": "Elon Musk Live at the Starship Tower | Epic Melodic Techno DJ Set 2026",
-    "dj": "FUTUR.",
-    "genre": "Techno",
-    "url": "https://www.youtube.com/watch?v=5Ka9X_YmRqA",
-    "publishedAt": "2026-12-05",
-    "categories": [],
-    "source": "FUTUR.",
-    "selection": "Automatic scanner"
-  },
-  {
     "id": "hGJ_l9LFT5k",
     "title": "🇰🇪 Kenyan Old School Hits Mix | Jua Cali, E Sir, Nonini, Kalamashaka & More | DJ Burn",
     "dj": "DJ BURN",
@@ -4160,17 +4138,6 @@
     "selection": "Automatic scanner"
   },
   {
-    "id": "32oY2s07Q2U",
-    "title": "JOHN WICK: Rome After Dark | Dark Melodic Techno & Peak Time Mix 2026",
-    "dj": "VANTHR",
-    "genre": "Techno",
-    "url": "https://www.youtube.com/watch?v=32oY2s07Q2U",
-    "publishedAt": "2026-12-03",
-    "categories": [],
-    "source": "VANTHR",
-    "selection": "Automatic scanner"
-  },
-  {
     "id": "zcoWjQq1_n8",
     "title": "🎧 2 Hours Melodic Techno & Progressive House Mix 2026 | Deep Journey 🌌",
     "dj": "Velora House Mix",
@@ -4421,6 +4388,153 @@
     "publishedAt": "2026-12-01",
     "categories": [],
     "source": "Bassport Music",
+    "selection": "Automatic scanner"
+  },
+  {
+    "id": "OglSmkZVfEw",
+    "title": "AFRO HOUSE LIVE IN IBIZA 2026 🌴 Deep & Hypnotic DJ Set | Black Coffee Style",
+    "dj": "Afro Records",
+    "genre": "House",
+    "url": "https://www.youtube.com/watch?v=OglSmkZVfEw",
+    "publishedAt": "2026-12-08",
+    "categories": [],
+    "source": "Afro Records",
+    "selection": "Automatic scanner"
+  },
+  {
+    "id": "bUlApElPJx8",
+    "title": "Decka | Vinyl Techno DJ Set | SECTION. | December 2026",
+    "dj": "SECTION.",
+    "genre": "Techno",
+    "url": "https://www.youtube.com/watch?v=bUlApElPJx8",
+    "publishedAt": "2026-12-07",
+    "categories": [],
+    "source": "SECTION.",
+    "selection": "Automatic scanner"
+  },
+  {
+    "id": "zQRlrEUX59Q",
+    "title": "Deep, Hypnotic House Mix | Slipping Away | Athens Afterhours #15",
+    "dj": "Priestson K.",
+    "genre": "House",
+    "url": "https://www.youtube.com/watch?v=zQRlrEUX59Q",
+    "publishedAt": "2026-12-07",
+    "categories": [],
+    "source": "Priestson K.",
+    "selection": "Automatic scanner"
+  },
+  {
+    "id": "oFcMCsqkyzA",
+    "title": "DJ REMIX 2026 - Remixes & Mashups of Popular Songs 2026 | DJ Remix Song Club Music Disco Dance Mix",
+    "dj": "Valentino Sirolli",
+    "genre": "Other",
+    "url": "https://www.youtube.com/watch?v=oFcMCsqkyzA",
+    "publishedAt": "2026-12-07",
+    "categories": [],
+    "source": "Valentino Sirolli",
+    "selection": "Automatic scanner"
+  },
+  {
+    "id": "QtTSOX74xRA",
+    "title": "Tomorrowland 2026 🔥 Hardwell, Alesso, Afrojack, Charlotte de Witte, Amelie Lens, Boris Brejcha",
+    "dj": "Tomorrowland Mainstage",
+    "genre": "Other",
+    "url": "https://www.youtube.com/watch?v=QtTSOX74xRA",
+    "publishedAt": "2026-12-07",
+    "categories": [],
+    "source": "Tomorrowland Mainstage",
+    "selection": "Automatic scanner"
+  },
+  {
+    "id": "9mKtwShkiBQ",
+    "title": "House Mix 2026 | DJ Set Alex Tolino – Beat&Sound Studio",
+    "dj": "Alex Tolino",
+    "genre": "House",
+    "url": "https://www.youtube.com/watch?v=9mKtwShkiBQ",
+    "publishedAt": "2026-12-06",
+    "categories": [],
+    "source": "Alex Tolino",
+    "selection": "Automatic scanner"
+  },
+  {
+    "id": "GP9a0N0Vu6o",
+    "title": "DJ Hits Mix 2027 ⚡ Ultimate Club Party  Best Electronic Dance MEGAMIX #16",
+    "dj": "ADV HIT MUSIC",
+    "genre": "Other",
+    "url": "https://www.youtube.com/watch?v=GP9a0N0Vu6o",
+    "publishedAt": "2026-12-06",
+    "categories": [
+      "megamix"
+    ],
+    "source": "ADV HIT MUSIC",
+    "selection": "Automatic scanner"
+  },
+  {
+    "id": "5BXG6PaQJjg",
+    "title": "Charlotte De Witte BEST HARD TECHNO 2026 👽 Full Set December 👽",
+    "dj": "Øro",
+    "genre": "Techno",
+    "url": "https://www.youtube.com/watch?v=5BXG6PaQJjg",
+    "publishedAt": "2026-12-06",
+    "categories": [],
+    "source": "Øro",
+    "selection": "Automatic scanner"
+  },
+  {
+    "id": "tn0-vDK22eU",
+    "title": "PARTY DANCE HITS 🎧 Beste Club Music & DJ Remixe | Eurodance Megamix",
+    "dj": "Dj Xyron",
+    "genre": "Other",
+    "url": "https://www.youtube.com/watch?v=tn0-vDK22eU",
+    "publishedAt": "2026-12-05",
+    "categories": [
+      "megamix"
+    ],
+    "source": "Dj Xyron",
+    "selection": "Automatic scanner"
+  },
+  {
+    "id": "3GggPubOg7c",
+    "title": "CHOWMEIN THE DJ - GROOVY & BOUNCY DEEP HOUSE MIX | DECEMBER 2026 (LIVE DJ SET)",
+    "dj": "Chowmein",
+    "genre": "House",
+    "url": "https://www.youtube.com/watch?v=3GggPubOg7c",
+    "publishedAt": "2026-12-04",
+    "categories": [],
+    "source": "Chowmein",
+    "selection": "Automatic scanner"
+  },
+  {
+    "id": "UJj0aDG8ga0",
+    "title": "Amelie Lens TECHNO MIX Berlin DECEMBER 2026 | Famous REMIX TRACKS",
+    "dj": "Talian Ghost Producer",
+    "genre": "Techno",
+    "url": "https://www.youtube.com/watch?v=UJj0aDG8ga0",
+    "publishedAt": "2026-12-04",
+    "categories": [],
+    "source": "Talian Ghost Producer",
+    "selection": "Automatic scanner"
+  },
+  {
+    "id": "W5qSRfKqH0k",
+    "title": "Tamanaramen | Boiler Room: Tokyo",
+    "dj": "Boiler Room",
+    "genre": "Other",
+    "url": "https://www.youtube.com/watch?v=W5qSRfKqH0k",
+    "publishedAt": "2026-12-02",
+    "categories": [],
+    "source": "Boiler Room",
+    "selection": "Automatic scanner"
+  },
+  {
+    "id": "OVL189EL8CM",
+    "title": "DJ ACA - Dark Side | Continuous Techno Mix #2 ",
+    "dj": "Dj ACA",
+    "genre": "Techno",
+    "url": "https://www.youtube.com/watch?v=OVL189EL8CM",
+    "publishedAt": "2026-12-02",
+    "categories": [],
+    "source": "Dj ACA",
     "selection": "Automatic scanner"
   }
 ]
