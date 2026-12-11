@@ -20,7 +20,7 @@ for i in range(0,len(ids),50):
     except (urllib.error.URLError, TimeoutError) as exc:
         print('Metadata temporarily unavailable:', type(exc).__name__)
         break
-blocked_names = {'afrosouls01', 'alexosbp', 'noiraofficialmk', 'afrosouls', 'noiraofficial'}
+blocked_names = set(["tomorrowlandultramainstage","harmonytomorrowland","mystictomorrow","djjarecki","advhitmusic","melodicplaces","melayurockreborn","visasoundcreations","divineafrohouse","afrohouseclub","koffienoir","sunsetafro","afroparadise","afrodeepvanta","dodgesoundz","technoaddict","djwingboy","bassasf","nightshiftloungemelodictechnohouse","luxenzatomorrowland","dannybhollywoodmusic","festivalenergy","zynoviatomorrowland","futurepulse","afronesia","voltrx","deepmelodictechno","deepmelodictechnoj4u","afrosouls01","alexosbp","noiraofficialmk","afrosouls","noiraofficial"])
 def normalized_name(value):
     return re.sub(r'[^a-z0-9]', '', str(value).lower())
 keep=[]
@@ -31,10 +31,10 @@ for x in rows:
     channel=s.get('channelId',x.get('channelId',x.get('source')))
     fields=[x.get(k,'') for k in ('title','original_title','description','artist','channel','dj')]
     fields.extend(s.get(k,'') for k in ('title','description','channelTitle','tags'))
-    if not v and ('spotify' in str(x.get('url','')).lower() or str(x.get('platform','')).lower() == 'spotify'):
+    if vid not in blocked and not any(normalized_name(x.get(k)) in blocked_names for k in ('source','dj','artist','channel','label','publisher')) and not v and ('spotify' in str(x.get('url','')).lower() or str(x.get('platform','')).lower() == 'spotify'):
         keep.append(x)
         continue
-    if any(normalized_name(value) in blocked_names for value in (s.get('channelTitle'), x.get('channel'), x.get('channelTitle'), x.get('source'), x.get('channelHandle'), x.get('artist'), x.get('uploader'))) or vid in blocked or channel in blocked or any(x.get(k) in blocked for k in ('channelId','source') if isinstance(x.get(k),str)) or x.get('containsSyntheticMedia') is True or v.get('status',{}).get('containsSyntheticMedia') is True or pattern.search(' '.join(map(str,fields))):
+    if any(normalized_name(value) in blocked_names for value in (s.get('channelTitle'), x.get('channel'), x.get('channelTitle'), x.get('source'), x.get('channelHandle'), x.get('artist'), x.get('uploader'), x.get('dj'), x.get('label'), x.get('publisher'))) or vid in blocked or channel in blocked or any(x.get(k) in blocked for k in ('channelId','source') if isinstance(x.get(k),str)) or x.get('containsSyntheticMedia') is True or v.get('status',{}).get('containsSyntheticMedia') is True or pattern.search(' '.join(map(str,fields))):
         if vid: blocked.add(vid)
     elif not v:
         keep.append(x)
