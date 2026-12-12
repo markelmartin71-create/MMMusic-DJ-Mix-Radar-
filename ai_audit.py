@@ -31,10 +31,7 @@ for x in rows:
     channel=s.get('channelId',x.get('channelId',x.get('source')))
     fields=[x.get(k,'') for k in ('title','original_title','description','artist','channel','dj')]
     fields.extend(s.get(k,'') for k in ('title','description','channelTitle','tags'))
-    if vid not in blocked and not any(normalized_name(x.get(k)) in blocked_names for k in ('source','dj','artist','channel','label','publisher')) and not v and ('spotify' in str(x.get('url','')).lower() or str(x.get('platform','')).lower() == 'spotify'):
-        keep.append(x)
-        continue
-    if any(normalized_name(value) in blocked_names for value in (s.get('channelTitle'), x.get('channel'), x.get('channelTitle'), x.get('source'), x.get('channelHandle'), x.get('artist'), x.get('uploader'), x.get('dj'), x.get('label'), x.get('publisher'))) or vid in blocked or channel in blocked or any(x.get(k) in blocked for k in ('channelId','source') if isinstance(x.get(k),str)) or x.get('containsSyntheticMedia') is True or v.get('status',{}).get('containsSyntheticMedia') is True or pattern.search(' '.join(map(str,fields))):
+    if any(normalized_name(value) in blocked_names for value in (s.get('channelTitle'), x.get('channel'), x.get('channelTitle'), x.get('source'), x.get('channelHandle'), x.get('artist'), x.get('uploader'), x.get('dj'), x.get('label'), x.get('publisher'))) or vid in blocked or (isinstance(channel,str) and channel in blocked) or any(x.get(k) in blocked for k in ('channelId','source') if isinstance(x.get(k),str)) or x.get('containsSyntheticMedia') is True or v.get('status',{}).get('containsSyntheticMedia') is True or pattern.search(' '.join(map(str,fields))):
         if vid: blocked.add(vid)
     elif not v:
         keep.append(x)
