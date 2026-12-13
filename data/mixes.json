@@ -3254,17 +3254,6 @@
     "selection": "Automatic scanner"
   },
   {
-    "id": "zA1O_hrA4R8",
-    "title": "DJ FISHER @ Live at Tomorrowland 2027 / Melodic Techno & Progressive House / Summer Mix",
-    "dj": "DRAVEX – EDM",
-    "genre": "Techno",
-    "url": "https://www.youtube.com/watch?v=zA1O_hrA4R8",
-    "publishedAt": "2026-12-05",
-    "categories": [],
-    "source": "DRAVEX – EDM",
-    "selection": "Automatic scanner"
-  },
-  {
     "id": "N0SQBzPoAoE",
     "title": "Vintage Culture @ Live at Tomorrowland 2027 / Melodic Techno & Progressive House / DJ Set",
     "dj": "ZYVORAX – EDM",
@@ -5016,6 +5005,140 @@
     "categories": [],
     "source": "Øro",
     "channelId": "UCMEvN1OpqvKU-h7999v8_MA",
+    "selection": "Automatic scanner"
+  },
+  {
+    "id": "XP2QETssa2o",
+    "title": "Old School R&B and Hip Hop Mix | Ja Rule, Nelly, Eve, Ashanti, Missy Elliott",
+    "dj": "Throwback Soul Radio",
+    "genre": "Hip Hop",
+    "url": "https://www.youtube.com/watch?v=XP2QETssa2o",
+    "publishedAt": "2026-12-13",
+    "categories": [],
+    "source": "Throwback Soul Radio",
+    "channelId": "UCUbt0V-05BPm6DHiWYTbkcQ",
+    "selection": "Automatic scanner"
+  },
+  {
+    "id": "Lnp0ZDdFjf4",
+    "title": "90s 2000s Hip Hop R&B Old School Mix | Best Rap Music Classics Throwback Hits Megamix | DJ SkyWalker",
+    "dj": "DJ SkyWalker",
+    "genre": "Hip Hop",
+    "url": "https://www.youtube.com/watch?v=Lnp0ZDdFjf4",
+    "publishedAt": "2026-12-12",
+    "categories": [
+      "megamix"
+    ],
+    "source": "DJ SkyWalker",
+    "channelId": "UCfO46nKcJ5yA9xn745hG7AA",
+    "selection": "Automatic scanner"
+  },
+  {
+    "id": "5VljoFGA3WY",
+    "title": "🔥 Strictly 1993 Hip Hop, Oldschool Mix by DJ Resolution Ft. De La Soul, Tribe Called Quest, WuTang",
+    "dj": "DJ RESOLUTION",
+    "genre": "Hip Hop",
+    "url": "https://www.youtube.com/watch?v=5VljoFGA3WY",
+    "publishedAt": "2026-12-12",
+    "categories": [],
+    "source": "DJ RESOLUTION",
+    "channelId": "UCIxjK2knCfAA5uKAbBss5WQ",
+    "selection": "Automatic scanner"
+  },
+  {
+    "id": "8H8hr_qnMmk",
+    "title": "Legendary Gangsta Rap 90s & 2000s 🔥 | Best Old School Hip Hop Mix",
+    "dj": "Power Up The Music",
+    "genre": "Hip Hop",
+    "url": "https://www.youtube.com/watch?v=8H8hr_qnMmk",
+    "publishedAt": "2026-12-08",
+    "categories": [],
+    "source": "Power Up The Music",
+    "channelId": "UCJztXk3AzEPdte0ko-r-2pw",
+    "selection": "Automatic scanner"
+  },
+  {
+    "id": "f4ZLNxcLZfs",
+    "title": "Josephine Wedekind @ Bucht der Träumer • Waldtraut Stage | Psytrance & Psychedelic Techno DJ Set",
+    "dj": "Josephine Wedekind",
+    "genre": "Techno",
+    "url": "https://www.youtube.com/watch?v=f4ZLNxcLZfs",
+    "publishedAt": "2026-12-13",
+    "categories": [],
+    "source": "Josephine Wedekind",
+    "channelId": "UCdb7xZkEn1rYxINM7oD-DdQ",
+    "selection": "Automatic scanner"
+  },
+  {
+    "id": "Z7VmFxcUr0A",
+    "title": "Peak Techno DJ Set | Ricardo Goytia - Agujero Negro Puerto Vallarta (Nov 6, 2026)",
+    "dj": "AGUJERO NEGRO MX",
+    "genre": "Techno",
+    "url": "https://www.youtube.com/watch?v=Z7VmFxcUr0A",
+    "publishedAt": "2026-12-11",
+    "categories": [],
+    "source": "AGUJERO NEGRO MX",
+    "channelId": "UCZ4G86qcr8RuatkclSr7XQg",
+    "selection": "Automatic scanner"
+  },
+  {
+    "id": "JzDE6pqvxDE",
+    "title": "Tech House Music Mix 2026 | DJ Set from The Sanctuary Milan | PIROX",
+    "dj": "BB SQVAD",
+    "genre": "House",
+    "url": "https://www.youtube.com/watch?v=JzDE6pqvxDE",
+    "publishedAt": "2026-12-09",
+    "categories": [],
+    "source": "BB SQVAD",
+    "channelId": "UC6ZS5yibRsmHqutbc1V4Z8A",
+    "selection": "Automatic scanner"
+  },
+  {
+    "id": "XZNVefSXJ8g",
+    "title": "VTSS DJ Set | @el_tony_mate Selected Sessions | Lyon 2026 | @beatport",
+    "dj": "Beatport",
+    "genre": "Other",
+    "url": "https://www.youtube.com/watch?v=XZNVefSXJ8g",
+    "publishedAt": "2026-12-09",
+    "categories": [],
+    "source": "Beatport",
+    "channelId": "UCyEMqKQPGdj8wKVKt2-agbQ",
+    "selection": "Automatic scanner"
+  },
+  {
+    "id": "TKOAlIYJEKU",
+    "title": "Alex Farell B2B MXGN – Live Techno Set | XXL Manchester | The Warehouse Project",
+    "dj": "Teletech",
+    "genre": "Techno",
+    "url": "https://www.youtube.com/watch?v=TKOAlIYJEKU",
+    "publishedAt": "2026-12-08",
+    "categories": [],
+    "source": "Teletech",
+    "channelId": "UC7AqBvvBoZYQpdAQSPhMuKA",
+    "selection": "Automatic scanner"
+  },
+  {
+    "id": "TgKJHOJj-70",
+    "title": "Calvin Clarke | Live at Anima Collectiv - Black Coffee | Caracas, Venezuela 2026 | Full DJ Set",
+    "dj": "Calvin Clarke",
+    "genre": "Other",
+    "url": "https://www.youtube.com/watch?v=TgKJHOJj-70",
+    "publishedAt": "2026-12-08",
+    "categories": [],
+    "source": "Calvin Clarke",
+    "channelId": "UC_MpVSWCDavmLcCnHmH76Cg",
+    "selection": "Automatic scanner"
+  },
+  {
+    "id": "mHxCsKXmXiE",
+    "title": "DIVINIUS – Viking & Peak Time Techno DJ Set | Ferragudo, Algarve, Portugal 2026",
+    "dj": "DIVINIUS  🐦‍⬛",
+    "genre": "Techno",
+    "url": "https://www.youtube.com/watch?v=mHxCsKXmXiE",
+    "publishedAt": "2026-12-06",
+    "categories": [],
+    "source": "DIVINIUS  🐦‍⬛",
+    "channelId": "UCqU6v4Hxq8rFm5kiNcN3Ocg",
     "selection": "Automatic scanner"
   }
 ]
