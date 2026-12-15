@@ -115,18 +115,6 @@
     "selection": "Manual editorial selection"
   },
   {
-    "id": "dX9g6LGvoEY",
-    "title": "SAM DIVINE - 555 IBIZA 2026 - CLOSING",
-    "dj": "Sam Divine",
-    "genre": "House",
-    "url": "https://www.youtube.com/watch?v=dX9g6LGvoEY",
-    "categories": [
-      "weekly"
-    ],
-    "source": "Sam Divine",
-    "selection": "Manual editorial selection"
-  },
-  {
     "id": "9MZz5YazOUo",
     "title": "James Hype B2B Tita Lau live @ Cafe Mambo, Ibiza 2026",
     "dj": "James Hype & Tita Lau",
@@ -2546,17 +2534,6 @@
     "publishedAt": "2026-12-08",
     "categories": [],
     "source": "Afro Records",
-    "selection": "Automatic scanner"
-  },
-  {
-    "id": "bUlApElPJx8",
-    "title": "Decka | Vinyl Techno DJ Set | SECTION. | December 2026",
-    "dj": "SECTION.",
-    "genre": "Techno",
-    "url": "https://www.youtube.com/watch?v=bUlApElPJx8",
-    "publishedAt": "2026-12-07",
-    "categories": [],
-    "source": "SECTION.",
     "selection": "Automatic scanner"
   },
   {
@@ -5582,6 +5559,178 @@
     "categories": [],
     "source": "DJCB Drum & Bass",
     "channelId": "UCWH2gwFCNh2EH8EkqtVBMYw",
+    "selection": "Automatic scanner"
+  },
+  {
+    "id": "YqRjX6AMRXo",
+    "title": "IceSplinter | DJ Set at Child's Play 5 · Halloween Madrid 2026",
+    "dj": "IceSplinter",
+    "genre": "Other",
+    "url": "https://www.youtube.com/watch?v=YqRjX6AMRXo",
+    "publishedAt": "2026-12-14",
+    "categories": [],
+    "source": "IceSplinter",
+    "channelId": "UCcLJyvVNKvYMtSWRo40cywg",
+    "selection": "Automatic scanner"
+  },
+  {
+    "id": "BKdZAj5YuuY",
+    "title": "Deep House Mix | Deep Mind Trip | Athens Afterhours #16",
+    "dj": "Priestson K.",
+    "genre": "House",
+    "url": "https://www.youtube.com/watch?v=BKdZAj5YuuY",
+    "publishedAt": "2026-12-14",
+    "categories": [],
+    "source": "Priestson K.",
+    "channelId": "UCuFAkjVWsUr81rkRTkVsREg",
+    "selection": "Automatic scanner"
+  },
+  {
+    "id": "mSAYd9R_svc",
+    "title": "Keepsakes | Vinyl Techno DJ Set | SECTION. | December 2026",
+    "dj": "SECTION.",
+    "genre": "Techno",
+    "url": "https://www.youtube.com/watch?v=mSAYd9R_svc",
+    "publishedAt": "2026-12-14",
+    "categories": [],
+    "source": "SECTION.",
+    "channelId": "UCQ9hZgQOHA_OOay4VIgQ-Vg",
+    "selection": "Automatic scanner"
+  },
+  {
+    "id": "X4jwJ-Tg07g",
+    "title": "The Best DJ Set of 2026 | Melodic Techno & Progressive House Mix",
+    "dj": "Chekirone",
+    "genre": "Techno",
+    "url": "https://www.youtube.com/watch?v=X4jwJ-Tg07g",
+    "publishedAt": "2026-12-14",
+    "categories": [],
+    "source": "Chekirone",
+    "channelId": "UCoBGjQyYyfXF1mlLW04djXA",
+    "selection": "Automatic scanner"
+  },
+  {
+    "id": "at1vIoyU2h8",
+    "title": "Let's Dance • Janax Pacha | World Rhythms • Live DJ Set at Guardians Festival 2026",
+    "dj": "Janax Pacha",
+    "genre": "Other",
+    "url": "https://www.youtube.com/watch?v=at1vIoyU2h8",
+    "publishedAt": "2026-12-14",
+    "categories": [],
+    "source": "Janax Pacha",
+    "channelId": "UCI4O_M7qaQFrWRmTF3D7uPg",
+    "selection": "Automatic scanner"
+  },
+  {
+    "id": "hTB65yIuuE4",
+    "title": "DJ REMIX 2026 - Remixes & Mashups of Popular Songs 2026 | DJ Remix Song Club Music Disco Dance Mix",
+    "dj": "Valentino Sirolli",
+    "genre": "Other",
+    "url": "https://www.youtube.com/watch?v=hTB65yIuuE4",
+    "publishedAt": "2026-12-14",
+    "categories": [],
+    "source": "Valentino Sirolli",
+    "channelId": "UCJKyu8bHNKC5lNX2o8qQ99g",
+    "selection": "Automatic scanner"
+  },
+  {
+    "id": "K15kCTU5KQE",
+    "title": "Nu-Disco House Party 🪩 Arthaa Live Disco House DJ Set",
+    "dj": "Arthaa",
+    "genre": "House",
+    "url": "https://www.youtube.com/watch?v=K15kCTU5KQE",
+    "publishedAt": "2026-12-13",
+    "categories": [],
+    "source": "Arthaa",
+    "channelId": "UCaV12Nl8N2eaRpjqwmL9kGg",
+    "selection": "Automatic scanner"
+  },
+  {
+    "id": "zLUmBENAQWI",
+    "title": "TECHNO 90s 🔥 REGGAE 90s & EURODANCE | MEGAMIX RETRO DJ MIX 2026",
+    "dj": "Jam",
+    "genre": "Techno",
+    "url": "https://www.youtube.com/watch?v=zLUmBENAQWI",
+    "publishedAt": "2026-12-12",
+    "categories": [
+      "megamix"
+    ],
+    "source": "Jam",
+    "channelId": "UC_qNwuSF4hZDWzR7kEqiddQ",
+    "selection": "Automatic scanner"
+  },
+  {
+    "id": "W-tWfxuB0IM",
+    "title": "BADROPS - Les Toilettes (Bali, Indonesia) / Live DJ Set Afro House, Indie Dance",
+    "dj": "BADROPS",
+    "genre": "House",
+    "url": "https://www.youtube.com/watch?v=W-tWfxuB0IM",
+    "publishedAt": "2026-12-11",
+    "categories": [],
+    "source": "BADROPS",
+    "channelId": "UCANF4u3ff9nmUYpmpCjka3Q",
+    "selection": "Automatic scanner"
+  },
+  {
+    "id": "6ed0NlO3ZAs",
+    "title": "MEGAMIX PARA BAILAR Y TOMAR Dj Pablo Rodriguez🎧",
+    "dj": "Dj Pablo Rodriguez - Tucuman",
+    "genre": "Other",
+    "url": "https://www.youtube.com/watch?v=6ed0NlO3ZAs",
+    "publishedAt": "2026-12-11",
+    "categories": [
+      "megamix"
+    ],
+    "source": "Dj Pablo Rodriguez - Tucuman",
+    "channelId": "UCkX1d9keRGfVv963xHGsgZA",
+    "selection": "Automatic scanner"
+  },
+  {
+    "id": "w8iF83eTk2I",
+    "title": "DJ SONG 2026 - Remixes & Mashups of Popular Songs 2026 | DJ Remix Song Club Music Disco Dance Mix DJ",
+    "dj": "Valentino Sirolli",
+    "genre": "Other",
+    "url": "https://www.youtube.com/watch?v=w8iF83eTk2I",
+    "publishedAt": "2026-12-11",
+    "categories": [],
+    "source": "Valentino Sirolli",
+    "channelId": "UCJKyu8bHNKC5lNX2o8qQ99g",
+    "selection": "Automatic scanner"
+  },
+  {
+    "id": "6rqyAAWvYx4",
+    "title": "She Makes the Silence Feel Electric | Melodic Techno & Progressive House DJ Set 2026",
+    "dj": "Chekirone",
+    "genre": "Techno",
+    "url": "https://www.youtube.com/watch?v=6rqyAAWvYx4",
+    "publishedAt": "2026-12-10",
+    "categories": [],
+    "source": "Chekirone",
+    "channelId": "UCoBGjQyYyfXF1mlLW04djXA",
+    "selection": "Automatic scanner"
+  },
+  {
+    "id": "uch28cOHfwA",
+    "title": "DJ NANA | NANA MUSIC – VOLUME ONE | 90s, Afro, Amapiano & Ethiopian Mix 2026 | Habeshan Mix | DJ ናና",
+    "dj": "Nana Music",
+    "genre": "Other",
+    "url": "https://www.youtube.com/watch?v=uch28cOHfwA",
+    "publishedAt": "2026-12-08",
+    "categories": [],
+    "source": "Nana Music",
+    "channelId": "UCuCt8Df-CZ__ZriIT6oBWNQ",
+    "selection": "Automatic scanner"
+  },
+  {
+    "id": "Y-RT7CWkRoc",
+    "title": "REGGAETON MIX #2 (Daddy Yankee, Don Omar, J Balvin, Cosculluela, Tito El Bambino) - BLESI DJ",
+    "dj": "BLESI DJ",
+    "genre": "Other",
+    "url": "https://www.youtube.com/watch?v=Y-RT7CWkRoc",
+    "publishedAt": "2026-12-08",
+    "categories": [],
+    "source": "BLESI DJ",
+    "channelId": "UCktX5VPfTjavj3aMRsjjSUQ",
     "selection": "Automatic scanner"
   }
 ]
