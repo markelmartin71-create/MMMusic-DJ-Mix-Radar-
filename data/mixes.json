@@ -6279,5 +6279,65 @@
     "source": "NAVAS DJ",
     "channelId": "UCq5yR5PmIfs2Gns0MQU9BSA",
     "selection": "Automatic scanner"
+  },
+  {
+    "id": "KlpaPXdhH1k",
+    "title": "Marsh DJ Set - Live From the Roundhouse, London",
+    "dj": "Marsh",
+    "genre": "Other",
+    "url": "https://www.youtube.com/watch?v=KlpaPXdhH1k",
+    "publishedAt": "2026-12-17",
+    "categories": [],
+    "source": "Marsh",
+    "channelId": "UC0A_lGU0Hw_mA1SGvl34Gfg",
+    "selection": "Automatic scanner"
+  },
+  {
+    "id": "eQCbDTNfFdc",
+    "title": "MATTN  Live @ Tomorrowland Thailand 2026 Mainstage",
+    "dj": "EDM Livesets",
+    "genre": "Other",
+    "url": "https://www.youtube.com/watch?v=eQCbDTNfFdc",
+    "publishedAt": "2026-12-13",
+    "categories": [],
+    "source": "EDM Livesets",
+    "channelId": "UCLTtReo61a_SiaCzXRWdkqg",
+    "selection": "Automatic scanner"
+  },
+  {
+    "id": "UNtPZrGdZ_Q",
+    "title": "Full On Psytrance Mix 2 Hours 🎧🌀 | Uplifting Trance DJ Set for Focus & Dance",
+    "dj": "FullOn Syndicate",
+    "genre": "Trance",
+    "url": "https://www.youtube.com/watch?v=UNtPZrGdZ_Q",
+    "publishedAt": "2026-12-13",
+    "categories": [],
+    "source": "FullOn Syndicate",
+    "channelId": "UCv3xMoZuoBFNveJBeUbc7nQ",
+    "selection": "Automatic scanner"
+  },
+  {
+    "id": "BvXOOVmn5wA",
+    "title": "HALŌ  Live @ Tomorrowland Thailand 2026 Mainstage",
+    "dj": "EDM Livesets",
+    "genre": "Other",
+    "url": "https://www.youtube.com/watch?v=BvXOOVmn5wA",
+    "publishedAt": "2026-12-11",
+    "categories": [],
+    "source": "EDM Livesets",
+    "channelId": "UCLTtReo61a_SiaCzXRWdkqg",
+    "selection": "Automatic scanner"
+  },
+  {
+    "id": "_LxB0kqq4Ss",
+    "title": "AFRO HOUSE MIX 2027 | HUGEL, Black Coffee, Keinemusik VOL.2",
+    "dj": "AFRODIOSA",
+    "genre": "House",
+    "url": "https://www.youtube.com/watch?v=_LxB0kqq4Ss",
+    "publishedAt": "2026-12-11",
+    "categories": [],
+    "source": "AFRODIOSA",
+    "channelId": "UC5qmIPpPuai6v6sb8oOHfTQ",
+    "selection": "Automatic scanner"
   }
 ]
