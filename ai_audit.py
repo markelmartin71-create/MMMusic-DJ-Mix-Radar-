@@ -65,7 +65,8 @@ for x in rows:
     if any(normalized_name(value) in blocked_names for value in (s.get('channelTitle'), x.get('channel'), x.get('channelTitle'), x.get('source'), x.get('channelHandle'), x.get('artist'), x.get('uploader'), x.get('dj'), x.get('label'), x.get('publisher'))) or vid in blocked or (isinstance(channel,str) and channel in blocked) or any(x.get(k) in blocked for k in ('channelId','source') if isinstance(x.get(k),str)) or x.get('containsSyntheticMedia') is True or v.get('status',{}).get('containsSyntheticMedia') is True or pattern.search(' '.join(map(str,fields))):
         if vid: blocked.add(vid)
     elif vid in labels and (not v or labels[vid] != 'clear'):
-        continue
+        # A failed lookup is not evidence of AI or deletion.
+        keep.append(x)
     elif not v:
         keep.append(x)
     elif v.get('status',{}).get('privacyStatus') != 'public':
